@@ -1,0 +1,148 @@
+/* global styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f7fb;
+}
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+h2 {
+  border-bottom: #dceeff solid 2px;
+  color: #0c3d73;
+  padding-bottom: 15px;
+}
+
+h3 {
+  color: #0b65ad;
+}
+.clear-fix {
+  clear: both;
+}
+.container {
+  width: 80%;
+  margin: 30px auto;
+}
+.section {
+  border-radius: 12px;
+  padding: 10px 20px;
+  background-color: white;
+  margin-bottom: 15px;
+}
+
+/* Header section */
+#header {
+  background-color: #18487b;
+  text-align: center;
+}
+h1 {
+  font-size: 30px;
+  font-weight: 300;
+  color: white;
+}
+.developer-title p {
+  font-size: 15px;
+  font-weight: 100;
+  color: #74c5ff;
+}
+#header .links {
+  padding: 20px;
+}
+#header .links a {
+  border: solid 2px #54789e;
+  background-color: #2a5685;
+  color: #dceeff;
+  padding: 10px;
+  border-radius: 20px;
+}
+/* about  section  */
+#aboutMe .about-me {
+  padding: 20px 0;
+}
+#aboutMe img {
+  width: 25%;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+#aboutMe .description {
+  display: inline-block;
+  vertical-align: top;
+  width: 73%;
+}
+#aboutMe .description p {
+  margin-bottom: 30px;
+}
+#aboutMe a {
+  padding: 12px;
+  border-radius: 10px;
+  background-color: #0b65ad;
+  color: white;
+}
+
+/* Skills section  */
+#mySkills .techs .tech {
+  padding: 10px;
+  width: 25%;
+  float: left;
+}
+#mySkills .techs .tech .inner {
+  border: solid 2px #dceeff;
+  background-color: #fbfdff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Experience section */
+#experience .work-exprience {
+  background-color: #f8fafc;
+  border-left: solid #0b65ad 5px;
+  border-radius: 15px;
+  padding: 20px 15px;
+}
+#experience img {
+  width: 10%;
+  border: solid 2px #dceeff;
+  border-radius: 10px;
+  vertical-align: top;
+}
+#experience .work-title {
+  width: 70%;
+  display: inline-block;
+  padding-left: 20px;
+}
+h4,
+h5 {
+  margin: 0 0 5px;
+}
+
+/* contact section */
+#contactMe {
+  background-color: #18487b;
+  color: white;
+}
+#contactMe h2 {
+  color: white;
+}
+#contactMe .links {
+  padding: 20px 10px;
+}
+#contactMe a {
+  padding: 12px;
+  border-radius: 10px;
+  background-color: #0b65ad;
+  color: white;
+  border: #dceeff solid 2px;
+}
+/* Footer  */
+
+.footer {
+  background-color: #071a35;
+  color: white;
+  padding: 20px;
+  margin: auto;
+  text-align: center;
+  border-radius: 12px;
+}
