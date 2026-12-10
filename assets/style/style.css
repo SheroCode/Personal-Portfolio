@@ -16,7 +16,7 @@ h2 {
   padding-bottom: 15px;
 }
 
-h3 {
+h3 ,span {
   color: #0b65ad;
 }
 .clear-fix {
@@ -94,8 +94,9 @@ h1 {
 #mySkills .techs .tech .inner {
   border: solid 2px #dceeff;
   background-color: #fbfdff;
-  padding: 10px;
+  padding: 10px 60px 10px 20px;
   border-radius: 10px;
+  box-shadow:#90a0ab 0px 2px  5px 0px;
 }
 
 /* Experience section */
@@ -111,6 +112,7 @@ h1 {
   border: solid 2px #dceeff;
   border-radius: 10px;
   vertical-align: top;
+  padding: 10px;
 }
 #experience .work-title {
   width: 70%;
